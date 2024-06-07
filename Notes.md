@@ -7,6 +7,12 @@
 - [ ] Idiomatic type and field names in sqlc-generated code using overrides (see [issue #7](https://github.com/artefactual-labs/ccp/issues/7)).
 - [ ] jobDecider expects implements to call `l.j.markComplete`, can we not do that ourselves from the parent exec?
 
+### Integration with vanilla Archivematica
+
+- Update Compose config to execute CCP instead of MCPServer.
+- Update Dashboard to talk to the Admin API instead of using the RPC-API.
+- Update ansible-archivematica-src, am-packbuild and deploy-pub.
+
 ### Ideas
 
 - Support in-browser transfer uploads.<br>
