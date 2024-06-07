@@ -23,7 +23,9 @@
   We could ditch Elasticsearch entirely!
 - Embed MCPClient.<br>
   Is this really hard? See https://github.com/kluctl/go-embed-python.
-- Support installations without SS.<br>
+- Support installations without Storage Service.<br>
+  Someone may prefer not to use Storage Service, we've seen that before.
+  There are only a few interactions throughtout the entire process.
 - Make the copy of the transfer part of the workflow.<br>
   There is too much work going on outside the workflow.
 - Rewrite controller using an event-based system similar to Temporal.<br>
