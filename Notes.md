@@ -15,6 +15,8 @@
 
 ### Ideas
 
+Ignore this, it's just a bunch of random thoughts coming up while doing other work.
+
 - Support in-browser transfer uploads.<br>
   Connect must have some way to support this, e.g. see [link](https://www.emcfarlane.com/blog/2023-05-16-grpc-large-files)).
 - Deprecate transfer types.<br>
