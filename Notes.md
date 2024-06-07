@@ -19,6 +19,8 @@
 - Deprecate outputClientScriptJob.<br>
   If we can afford making it a global config parameter, or per-request.<br>
   Only used for AIP and DIP store, it'd be a nice simplification.
+- Deprecate decisions.<br>
+  I don't think this is really possible but hey.
 - Reimplement search using Bleve and task routing.<br>
   We could ditch Elasticsearch entirely!
 - Embed MCPClient.<br>
