@@ -1,11 +1,21 @@
 ### Tasks without issues
 
+##### P0
+
 - [ ] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow
 - [ ] Figure out TODOs around auto-approval, e.g. see PreconfiguredChoice (Transfers.Decide)
 - [ ] Identify more issues around the path list parameter in PackageCreate
+
+##### P1
+
+- [ ] Context linter is reporting a few small issues
 - [ ] Speed up integration tests by reusing MySQL instances between runs.
-- [ ] Idiomatic type and field names in sqlc-generated code using overrides (see [issue #7](https://github.com/artefactual-labs/ccp/issues/7)).
 - [ ] jobDecider expects implements to call `l.j.markComplete`, can we not do that ourselves from the parent exec?
+
+##### P2
+
+- [ ] Idiomatic type and field names in sqlc-generated code using overrides (see [issue #7](https://github.com/artefactual-labs/ccp/issues/7)).
+
 
 ### Integration with vanilla Archivematica
 
