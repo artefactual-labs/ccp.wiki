@@ -2,9 +2,9 @@
 
 ##### P0
 
-- [ ] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow
-- [ ] Figure out TODOs around auto-approval, e.g. see PreconfiguredChoice (Transfers.Decide)
-- [ ] Identify more issues around the path list parameter in PackageCreate
+- [ ] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow.
+- [ ] Figure out TODOs around auto-approval, e.g. see PreconfiguredChoice (Transfers.Decide).
+- [ ] Identify more issues around the path list parameter in PackageCreate, are we formatting the paths properly for Storage Service?
 
 ##### P1
 
