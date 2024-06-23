@@ -1,1 +1,3 @@
-Welcome to the ccp wiki!
+* [Notes](./notes)
+* [TODO](./todo)
+
