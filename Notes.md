@@ -1,23 +1,3 @@
-### Tasks without issues
-
-##### P0
-
-- [ ] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow.
-- [ ] Figure out TODOs around auto-approval, e.g. see PreconfiguredChoice (Transfers.Decide).
-- [ ] Identify more issues around the path list parameter in PackageCreate, are we formatting the paths properly for Storage Service?
-
-##### P1
-
-- [ ] Context linter is reporting a few small issues
-- [ ] Speed up integration tests by reusing MySQL instances between runs.
-- [ ] jobDecider expects implements to call `l.j.markComplete`, can we not do that ourselves from the parent exec?
-
-##### P2
-
-- [ ] Idiomatic type and field names in sqlc-generated code using overrides (see [issue #7](https://github.com/artefactual-labs/ccp/issues/7)).
-- [ ] The `store` implements a lot of types that overlap with our proto types, should I have `store` use the latter instead? E.g. see how a Job is defined in both places.
-
-
 ### Integration with vanilla Archivematica
 
 - Update Compose config to execute CCP instead of MCPServer.
