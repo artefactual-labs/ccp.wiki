@@ -2,6 +2,7 @@
 
 ##### P0
 
+- [ ] In development, CCP container takes 10s to restart: investigate cancellation pipeline.
 - [ ] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow.
 - [ ] Implement PackageCreate with `auto_approve=False`.
 - [ ] Implement PackageCreate with `wait_until_complete=False`.
