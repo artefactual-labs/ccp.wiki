@@ -2,6 +2,7 @@
 
 ##### P0
 
+- [ ] Integration fails in GitHub CI
 - [ ] CCP may take too long to stop because gearmin.Stop() stucks (wg.Wait).
 - [ ] Implement PackageCreate with `auto_approve=False`.
 - [ ] Implement PackageCreate with `wait_until_complete=False`.
