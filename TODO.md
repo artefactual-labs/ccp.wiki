@@ -2,12 +2,12 @@
 
 ##### P0
 
-- [ ] In development, CCP container takes 10s to restart: investigate cancellation pipeline.
-- [ ] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow.
+- [ ] CCP may take too long to stop because gearmin.Stop() stucks.
 - [ ] Implement PackageCreate with `auto_approve=False`.
 - [ ] Implement PackageCreate with `wait_until_complete=False`.
 - [ ] Review use of `path` parameter and coordination with Storage Service.
 - [ ] Review use of choices using `pos int`, is it breaking something we haven't seen yet?
+- [x] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow.
 
 ##### P1
 
