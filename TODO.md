@@ -2,7 +2,7 @@
 
 ##### P0
 
-- [ ] CCP may take too long to stop because gearmin.Stop() stucks.
+- [ ] CCP may take too long to stop because gearmin.Stop() stucks (wg.Wait).
 - [ ] Implement PackageCreate with `auto_approve=False`.
 - [ ] Implement PackageCreate with `wait_until_complete=False`.
 - [ ] Review use of `path` parameter and coordination with Storage Service.
