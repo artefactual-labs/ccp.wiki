@@ -18,5 +18,6 @@
 
 ##### P2
 
+- [ ] Telemetry!
 - [ ] Idiomatic type and field names in sqlc-generated code using overrides (see [issue #7](https://github.com/artefactual-labs/ccp/issues/7)).
 - [ ] The `store` implements a lot of types that overlap with our proto types, should I have `store` use the latter instead? E.g. see how a Job is defined in both places.
