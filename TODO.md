@@ -12,8 +12,8 @@
 
 ##### P1
 
-- [x] Context linter is reporting a few small issues.
 - [ ] Speed up integration tests by reusing MySQL instances between runs.
+- [x] Context linter is reporting a few small issues.
 - [x] jobDecider expects implements to call `l.j.markComplete`, can we not do that ourselves from the parent exec?
 
 ##### P2
