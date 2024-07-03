@@ -5,6 +5,7 @@
 - [ ] Integration fails in GitHub CI
 - [ ] Implement PackageCreate with `auto_approve=False`.
 - [ ] Implement PackageCreate with `wait_until_complete=False`.
+- [ ] Implement activeAgent record during decision resolution.
 - [ ] Review use of `path` parameter and coordination with Storage Service.
 - [ ] Review use of choices using `pos int`, is it breaking something we haven't seen yet?
 - [x] CCP may take too long to stop because gearmin.Stop() stucks (wg.Wait).
