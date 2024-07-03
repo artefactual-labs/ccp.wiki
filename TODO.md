@@ -3,11 +3,11 @@
 ##### P0
 
 - [ ] Integration fails in GitHub CI
-- [ ] CCP may take too long to stop because gearmin.Stop() stucks (wg.Wait).
 - [ ] Implement PackageCreate with `auto_approve=False`.
 - [ ] Implement PackageCreate with `wait_until_complete=False`.
 - [ ] Review use of `path` parameter and coordination with Storage Service.
 - [ ] Review use of choices using `pos int`, is it breaking something we haven't seen yet?
+- [x] CCP may take too long to stop because gearmin.Stop() stucks (wg.Wait).
 - [x] Write an integration test to validate the start of transfer by dropping contents to a watched directory workflow.
 
 ##### P1
