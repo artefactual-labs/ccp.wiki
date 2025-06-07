@@ -1,33 +1,7 @@
-### Integration with vanilla Archivematica
+# Notes
 
-- Update Compose config to execute CCP instead of MCPServer.
-- Update Dashboard to talk to the Admin API instead of using the RPC-API.
-- Update ansible-archivematica-src, am-packbuild and deploy-pub.
+## CCPv2
 
-### Ideas
+### Versions
 
-Ignore this, it's just a bunch of random thoughts coming up while doing other work.
-
-- Support in-browser transfer uploads.<br>
-  Connect must have some way to support this, e.g. see [link](https://www.emcfarlane.com/blog/2023-05-16-grpc-large-files)).
-- Deprecate transfer types.<br>
-  This is a desire in vanilla Archivematica.
-- Deprecate watched directories.<br>
-  Used when switching chain context, but not really necessary.<br>
-  Used when starting new transfers, but can be safely deprecated given the better workflows provided.<br>
-- Deprecate outputClientScriptJob.<br>
-  If we can afford making it a global config parameter, or per-request.<br>
-  Only used for AIP and DIP store, it'd be a nice simplification.
-- Deprecate decisions.<br>
-  I don't think this is really possible but hey.
-- Reimplement search using Bleve and task routing.<br>
-  We could ditch Elasticsearch entirely!
-- Embed MCPClient.<br>
-  Is this really hard? See https://github.com/kluctl/go-embed-python.
-- Support installations without Storage Service.<br>
-  Someone may prefer not to use Storage Service, we've seen that before.
-  There are only a few interactions throughtout the entire process.
-- Make the copy of the transfer part of the workflow.<br>
-  There is too much work going on outside the workflow.
-- Rewrite controller using an event-based system similar to Temporal.<br>
-  That would allow for greater visibility and resilience.
+...
