@@ -13,3 +13,4 @@
 * `/buf.lock`
 * `/.pre-commit-config.yaml`
 * `/worker/pyproject.toml`
+* `/Dockerfile`
