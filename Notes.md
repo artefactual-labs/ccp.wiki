@@ -27,3 +27,7 @@
 * `/.github/workflows/*`<br>
 * `/web/package.json`<br>
 * `/Dockerfile`<br>
+
+#### Deps that need special care
+
+#### protovalidate
