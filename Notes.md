@@ -32,4 +32,8 @@
 
 ##### protovalidate
 
-See this pull request: https://github.com/artefactual-labs/ccp/pull/82/commits. `buf.build/go/protovalidate` is listed in your `go.mod`, but also in `buf.yaml`. There is also `buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go` in your `go.mod`. Make sure they're all compatible with each other. The [protovalidate-go releases page](https://github.com/bufbuild/protovalidate-go/releases) often describes compatibility details.
+* `buf.build/go/protovalidate` is listed by `go.mod`,
+* `buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go` is listed by `go.mod`
+* `buf.build/bufbuild/protovalidate` is listed by `buf.yaml` and `buf.lock`
+
+Make sure they're all compatible with each other. The [protovalidate-go releases page](https://github.com/bufbuild/protovalidate-go/releases) often describes compatibility details. See this pull request: https://github.com/artefactual-labs/ccp/pull/82/commits.
