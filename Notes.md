@@ -16,7 +16,7 @@
 * `/buf.yaml`<br>
    Manual updates, then run `buf dep update` to update the lock file.
 
-* `/.pre-commit-config.yaml`
+* `/.pre-commit-config.yaml`<br>
    uvx pre-commit autoupdate
 
 * `/worker/pyproject.toml`
