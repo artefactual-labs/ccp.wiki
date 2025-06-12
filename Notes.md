@@ -36,7 +36,7 @@
 * `buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go` is listed by `go.mod`
 * `buf.build/bufbuild/protovalidate` is listed by `buf.yaml` and `buf.lock`
 
-Make sure they're all compatible with each other. The [protovalidate-go releases page](https://github.com/bufbuild/protovalidate-go/releases) often describes compatibility details. Then run the command below and commit the changes:
+Make sure they're all compatible with each other. The [protovalidate-go releases page](https://github.com/bufbuild/protovalidate-go/releases) often describes compatibility details. Then run the command below, make sures that the tests are still passing and commit the changes:
 
     just gen-buf
 
