@@ -4,7 +4,7 @@
 
 ### Version management
 
-#### Requires manual work
+#### Requires manual work
 
 * `/.bine.json`<br>
   Run `go tool bine list --outdated` or `go tool bine upgrade` directly.
