@@ -1,3 +1,2 @@
-* [Notes](./notes)
 * [TODO](./todo)
-
+* [Version updates](./Version-updates)
