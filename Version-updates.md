@@ -1,10 +1,13 @@
-# Notes
+# Version updates
 
-## CCPv2
+## Automated with Dependabot
 
-### Version management
+* `/go.mod`<br>
+* `/.github/workflows/*`<br>
+* `/web/package.json`<br>
+* `/Dockerfile`<br>
 
-#### Requires manual work
+## Requires manual work
 
 * `/.bine.json`<br>
   Run `go tool bine list --outdated` or `go tool bine upgrade` directly.
@@ -21,16 +24,9 @@
 
 * `/worker/pyproject.toml`
 
-#### Automated with Dependabot
+## Deps that need special care
 
-* `/go.mod`<br>
-* `/.github/workflows/*`<br>
-* `/web/package.json`<br>
-* `/Dockerfile`<br>
-
-#### Deps that need special care
-
-##### protovalidate
+### protovalidate
 
 * `buf.build/go/protovalidate` is listed by `go.mod`,
 * `buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go` is listed by `go.mod`
