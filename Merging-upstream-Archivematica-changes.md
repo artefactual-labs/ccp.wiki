@@ -1,4 +1,4 @@
-## Checking for upstream changes
+## Checking for upstream changes
 
 Before merging new code from the Archivematica repository into our fork, it's useful to see what commits we don’t yet have. For this purpose, we provide the command:
 
